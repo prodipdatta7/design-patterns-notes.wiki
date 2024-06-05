@@ -1,16 +1,16 @@
-Welcome to the design-patterns-notes wiki! <br />
-Here I will write about the design patterns used in software engineering. Also, I have written the example code implementing the patterns in the .net core. 
+## Welcome to the design-patterns-notes wiki! <br />
+### Here I will write about the design patterns used in software engineering. Also, I have written the example code implementing the patterns in the .net core. 
 
 ***
 
 ### Table of Contents
-- [The Observer Pattern](The-Observer-pattern)
-- [The Decorator Pattern](The-Decorator-pattern)
-- [The Factory Pattern](The-Factory-pattern)
-- [The Singleton Pattern](The-Singleton-pattern)
-- [The Command Pattern](The-Command-pattern)
-- [The Adapter Pattern](The-Adapter-pattern)
-- [The Facade Pattern](The-Facade-pattern)
-- [The Template Method Pattern](The-Template-Method-pattern)
-- [The Iterator and Composite Pattern](The-Iterator-and-Composite-pattern)
-- [The Proxy Pattern](The-Proxy-pattern)
+1. [The Observer Pattern](1.-The-Observer-pattern)
+2. [The Decorator Pattern](2.-The-Decorator-pattern)
+3. [The Factory Pattern](3.-The-Factory-pattern)
+4. [The Singleton Pattern](4.-The-Singleton-pattern)
+5. [The Command Pattern](5.-The-Command-pattern)
+6. [The Adapter Pattern](6.-The-Adapter-pattern)
+7. [The Facade Pattern](7.-The-Facade-pattern)
+8. [The Template Method Pattern](8.-The-Template-Method-pattern)
+9. [The Iterator and Composite Pattern](9.-The-Iterator-and-Composite-pattern)
+10. [The Proxy Pattern](10.-The-Proxy-pattern)
