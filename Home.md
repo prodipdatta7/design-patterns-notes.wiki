@@ -4,4 +4,4 @@ Here I will write about the design patterns used in software engineering. Also, 
 ***
 
 ### Table of Contents
-- [The Observer Pattern](The Observer Pattern)
+- [The Observer Pattern](The-Observer-pattern)
