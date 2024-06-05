@@ -2,4 +2,4 @@
 ***
 
 ## Table of Contents
-- [Observer Pattern](#Observer Pzattern)
+- [Observer Pattern](#Observer)
